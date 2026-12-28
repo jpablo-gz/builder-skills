@@ -1,4 +1,4 @@
-<img src="assets/builder-skills-banner.png" alt="builder skills banner"/>
+<img src="assets/builder-skills-banner.png" width="100%" alt="builder skills banner"/>
 
 # builder-skills
 
