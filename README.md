@@ -1,10 +1,12 @@
+<img src="assets/builder-skills-banner.png" alt="builder skills banner"/>
+
 # builder-skills
 
 A growing toolbox of skills for AI I make for the way I build things.
 
 ## Skills
 
-### [extract-idea](extract-idea/SKILL.md)
+#### [extract-idea](extract-idea/SKILL.md)
 
 Helps shape a product idea into a clear guide before technical planning begins. It clarifies the intended users, their needs, the product experience, and what belongs in the first version. It can suggest improvements and research alternatives, while leaving decisions with the user. The resulting `idea.md` records the user's chosen direction and stays focused on the product itself.
 
