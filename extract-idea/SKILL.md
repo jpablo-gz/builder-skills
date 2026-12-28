@@ -16,7 +16,7 @@ Create a clear `idea.md` that captures the product the user wants to build and g
 - Do not present guesses, suggestions, or research findings as decisions the user made.
 - Offer useful improvements, but let the user decide whether to adopt them.
 - If an idea seems impractical, explain the specific limit and suggest options that preserve the user's main goal.
-- Do not include competitor research or unaccepted suggestions in `idea.md`.
+- Keep competitor research, technology research, feasibility findings, and unaccepted suggestions out of `idea.md`. Share research findings with the user separately.
 - Keep product definition separate from technical implementation planning.
 
 ## Process
@@ -50,13 +50,15 @@ If the answer would not change the product description or first-version scope, d
 
 Ask clear, focused questions. If an answer is broad, ask for an example. If two details conflict, explain the conflict briefly and ask which one the user wants.
 
-### 3. Suggest improvements and research options
+### 3. Research products and current technology
 
-When you see a useful improvement, explain what you suggest, why it may help, and any important cost or trade-off. Let the user decide whether to adopt it.
+Research the idea's viability when web access is available. Check relevant current technologies, services, and capabilities to see whether they can support the product's main features. Also look for similar products when that would help the user make a decision. Prefer current, reliable sources such as official product documentation.
 
-If a relevant product or alternative could help the user make a decision, research it when web access is available. Share useful findings and sources with the user. Do not add the research to `idea.md` or change the idea based on it unless the user chooses to do so.
+Share a concise assessment with the user. Separate sourced facts from your judgment, include links, and explain what appears feasible today, what has important limits or dependencies, and what remains uncertain. Do not claim something is impossible unless reliable evidence supports that conclusion.
 
-If web research is unavailable, say that you have not checked external sources. Do not make up findings.
+If a limitation affects the idea, explain the limitation and offer alternatives that address it while preserving the user's main goal. The user decides whether to consider or adopt any alternative.
+
+If web research is unavailable, tell the user that current feasibility could not be checked. Do not make up findings.
 
 ### 4. Confirm the intended product
 
@@ -66,9 +68,11 @@ Ask for correction when an important part is unclear or your interpretation coul
 
 ### 5. Check feasibility and first-version scope
 
-Use the limits the user has shared. If a missing limit could change the recommendation, ask about it. Otherwise, mark it as unknown.
+Consider both the user's stated limits and the research about current technology from step 3. If a missing user limit could change the recommendation, ask about it. Otherwise, mark it as unknown.
 
-If the full idea seems difficult to achieve within those limits, explain why and offer one or more smaller options that preserve the main goal. Do not remove an important part of the idea without the user's agreement.
+Judge feasibility only against stated limits or reliable evidence. Do not call an idea impractical based only on personal preference or an untested assumption.
+
+If research or a stated limit reveals a real obstacle, explain how it affects the idea and offer one or more alternatives that preserve the main goal. Share this assessment with the user only. Do not add it to `idea.md`. The user decides whether to change the idea.
 
 Separate what the first version needs to deliver the main result from ideas that can wait. Label estimates as estimates and state what they depend on.
 
@@ -103,7 +107,7 @@ Features the user wants to consider after the first version.
 Important preferences, constraints, and things the product must or must not do.
 
 ## Open questions
-Important details the user has not decided yet.
+Include only unanswered questions that could change the product or its first version.
 
 ### 7. Completion check
 
