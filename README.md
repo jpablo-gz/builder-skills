@@ -1,10 +1,10 @@
-<img src="assets/bs-banner.png" width="100%" alt="builder skills banner"/>
+<img src="assets/bs-banner.gif" width="100%" alt="builder skills banner"/>
 
 <p align="center">
     A growing toolbox of skills for AI I make for the way I build things.
 </p>
 
-<img src="assets/bs-line.png" width="100%"/>
+<img src="assets/bs-line.gif" width="100%"/>
 
 <h1 align="center"> SKILLS </h1>
 
@@ -12,7 +12,7 @@
 
 Helps shape a product idea into a clear guide before technical planning begins. It clarifies the intended users, their needs, the product experience, and what belongs in the first version. It can suggest improvements and research alternatives, while leaving decisions with the user. The resulting `idea.md` records the user's chosen direction and stays focused on the product itself.
 
-<img src="assets/bs-line.png" width="100%"/>
+<img src="assets/bs-line.gif" width="100%"/>
 
 <h1 align="center"> CLAUDE CONFIG </h1>
 
@@ -23,7 +23,7 @@ Reusable rules for **Claude Code**. Copy the file to the root of any repository 
 
 Git commits: commits and pushes only when asked, with a consistent title format and set of types.
 
-<img src="assets/bs-line.png" width="100%"/>
+<img src="assets/bs-line.gif" width="100%"/>
 
 <h2 align="center"> LICENSE </h2>
 
@@ -31,4 +31,11 @@ Unless a file says otherwise, the skills and documentation in this repository ar
 
 Suggested credit: “Based on **builder-skills** by **jpablo-gz** ([github.com/jpablo-gz/builder-skills](https://github.com/jpablo-gz/builder-skills)), licensed under CC BY 4.0. Changes: [describe changes or say none].”
 
-<img src="assets/bs-line.png" width="100%"/>
+<img src="assets/bs-line.gif" width="100%"/>
+
+
+<p align="center">
+  <em>Let´s build :)</em>
+  <br>
+  <img src="assets/clawd-img.png" width="200" alt="Clawd">
+</p>
