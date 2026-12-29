@@ -1,6 +1,8 @@
 <img src="assets/bs-banner.png" width="100%" alt="builder skills banner"/>
 
-A growing toolbox of skills for AI I make for the way I build things.
+<p align="center">
+    A growing toolbox of skills for AI I make for the way I build things.
+</p>
 
 <img src="assets/bs-line.png" width="100%"/>
 
