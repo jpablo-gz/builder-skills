@@ -1,7 +1,7 @@
 # Git commits
 
 - Commit and push only when the user explicitly asks. Later changes need a new request.
-- Title: `<type> (<scope>) : <description>`, or `<type> : <description>` without a scope.
+- Title: `(<type>) <scope> : <description>`, or `(<type>) : <description>` without a scope.
 - Lowercase type, imperative mood, under 50 characters, no trailing period.
 
 ## Types
