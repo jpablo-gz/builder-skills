@@ -66,6 +66,7 @@ flowchart TD
 
 - You can start at any step.
 - If <b>architect-guard</b> finds problems in the code after a stage, fix them in **Build**.
+- If you want to keep something <b>architect-guard</b> reports, record the decision in `tech-plan.md`, or in `idea.md` if it changes the product, so it is not reported again.
 - <b>commit-n-push</b> can run <b>code-guard</b> for you, so you do not need to call it separately.
 
 <img src="assets/bs-line.png" width="100%"/>

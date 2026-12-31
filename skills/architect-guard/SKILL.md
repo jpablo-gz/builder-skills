@@ -18,6 +18,7 @@ Explain how well the architecture supports what the product needs, which design 
 - Do not fix anything during the review, even if the user asks for both in the same message. Leave the changes for the next message.
 - Judge the design against the product's real needs and size, not against a fashionable pattern.
 - Support each problem with evidence from the code or plan. Separate facts from your judgment.
+- Respect the decisions and accepted risks in `tech-plan.md`. Report them again only if the situation has changed or they now cause High impact harm.
 - Prefer small, gradual improvements. Recommend a rewrite only when smaller changes cannot solve the problem.
 - Do not report line-level bugs or style issues unless they reveal a design problem. Use `code-guard` for those.
 
@@ -74,4 +75,4 @@ End with one result:
 - **Solid:** no High impact problems
 - **Needs changes:** at least one High impact problem
 
-If the design is sound, say so without inventing problems. Do not apply the recommendations; tell the user they can ask for them in the next message.
+If the design is sound, say so without inventing problems. Do not apply the recommendations; tell the user they can ask for them in the next message. If the user accepts a problem as it is, suggest recording that decision in `tech-plan.md`.
