@@ -6,7 +6,7 @@
 
 <img src="assets/bs-line.png" width="100%"/>
 
-<h1 align="center"> SKILLS </h1>
+<h1 align="center"><strong style="color: #2da44e;">SKILLS</strong></h1>
 
 ### - [extract-idea](skills/extract-idea/SKILL.md)
 
@@ -30,10 +30,31 @@ Reviews the current changes, runs the checks the project already has, and create
 
 <img src="assets/bs-line.png" width="100%"/>
 
-<h1 align="center"> CLAUDE CONFIG </h1>
+<h1 align="center"><strong style="color: #2da44e;">How they work together?</strong></h1>
+
+Use the first two skills once to define the project, and the last two with every change you build.
+
+```mermaid
+flowchart TD
+    A["extract-idea"] -->|idea.md| B["tech-plan"]
+    B -->|tech-plan.md| C["Build"]
+    C --> D["code-guard"]
+    D -->|Needs changes| C
+    D -->|Ready| E["commit-n-push"]
+    E -->|Next change| C
+
+    classDef green fill:transparent,stroke:#2da44e,stroke-width:2px
+    class A,B,C,D,E green
+    linkStyle default stroke:#2da44e,stroke-width:2px
+```
+
+You can start at any step. <b>commit-n-push</b> can also run <b>code-guard</b> for you.
+
+<img src="assets/bs-line.png" width="100%"/>
+
+<h1 align="center"><strong style="color: #2da44e;">CLAUDE CONFIG</strong></h1>
 
 ### - [CLAUDE.md](CLAUDE.md)
-
 
 Reusable rules for **Claude Code**. Copy the file to the root of any repository to use them.
 
@@ -41,7 +62,7 @@ Git commits: commits and pushes only when asked, with a consistent title format 
 
 <img src="assets/bs-line.png" width="100%"/>
 
-<h1 align="center"> LICENSE </h1>
+<h1 align="center"><strong style="color: #2da44e;">LICENSE</strong></h1>
 
 Unless a file says otherwise, the skills and documentation in this repository are licensed under [CC BY 4.0](LICENSE). You may copy, share, and adapt them, including for commercial use, as long as you credit the creator, link to the license, and say whether you made changes.
 
