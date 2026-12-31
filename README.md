@@ -8,9 +8,19 @@
 
 <h1 align="center"> SKILLS </h1>
 
-### - [extract-idea](extract-idea/SKILL.md)
+### - [extract-idea](skills/extract-idea/SKILL.md)
 
 Helps shape a product idea into a clear guide before technical planning begins. It clarifies the intended users, their needs, the product experience, and what belongs in the first version. It can suggest improvements and research alternatives, while leaving decisions with the user. The resulting `idea.md` records the user's chosen direction and stays focused on the product itself.
+
+### - [tech-plan](skills/tech-plan/SKILL.md)
+
+Turns a product idea into a technical plan before construction begins. It interviews the user to learn what matters most in the project, researches current tools, and recommends options, while leaving the main decisions with the user. The resulting `tech-plan.md` contains only the final plan: which tools to use, where and how to use them, and in what order to build the first version. It works especially well with [extract-idea](skills/extract-idea/SKILL.md), because it builds the plan from the same `idea.md` that skill creates.
+
+### - [commit-n-push](skills/commit-n-push/SKILL.md)
+
+Reviews the current changes, runs the checks the project already has, and creates a commit that follows the rules in `CLAUDE.md`. It stops and reports the problem if the review finds something serious or a check fails. It works best with the [code-guard](skills/code-guard/SKILL.md) skill installed.
+
+> **Note:** this skill automatically pushes the commit to the project's GitHub repository, without asking for confirmation first. If you do not want this, edit the skill to fit your needs before using it.
 
 <img src="assets/bs-line.png" width="100%"/>
 

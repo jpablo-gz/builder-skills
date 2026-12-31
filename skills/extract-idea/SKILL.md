@@ -86,7 +86,7 @@ Remove outdated details when the user changes direction. Adapt the sections belo
 
 Use this template for `idea.md`:
 
-# Project Idea
+# <product name>
 
 ## Product goal
 What the product is, who it is for, and what result it should provide.
