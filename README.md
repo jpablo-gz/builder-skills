@@ -16,6 +16,12 @@ Helps shape a product idea into a clear guide before technical planning begins. 
 
 Turns a product idea into a technical plan before construction begins. It interviews the user to learn what matters most in the project, researches current tools, and recommends options, while leaving the main decisions with the user. The resulting `tech-plan.md` contains only the final plan: which tools to use, where and how to use them, and in what order to build the first version. It works especially well with [extract-idea](skills/extract-idea/SKILL.md), because it builds the plan from the same `idea.md` that skill creates.
 
+### - [code-guard](skills/code-guard/SKILL.md)
+
+Reviews code changes before they are committed. It looks for bugs and problems with security, architecture, performance, maintainability, and missing tests. Each finding includes the file and line, an explanation, and a suggested solution, and the review ends with **Ready** or **Needs changes**.
+
+> **Note:** this skill only reviews and never changes your code. To apply its suggestions, ask for them in a new message after the review ends.
+
 ### - [commit-n-push](skills/commit-n-push/SKILL.md)
 
 Reviews the current changes, runs the checks the project already has, and creates a commit that follows the rules in `CLAUDE.md`. It stops and reports the problem if the review finds something serious or a check fails. It works best with the [code-guard](skills/code-guard/SKILL.md) skill installed.
