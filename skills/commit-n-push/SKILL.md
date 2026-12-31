@@ -17,6 +17,7 @@ Review and check the changes, then create a commit to the project repository.
 - Never hide, ignore, or work around an error. Do not use `--no-verify`, disable checks, or weaken tests.
 - Do not fix problems during this process. Report them and stop.
 - After creating the commit, push it to the configured GitHub remote if the connection is available. If the push fails, report the error and stop.
+- Do not add `Co-authored-by` trailers to commit messages.
 
 ## Process
 
@@ -30,18 +31,21 @@ If nothing is staged, choose the files that belong in the commit. Leave out file
 
 ### 2. Review the code
 
-Choose which skill reviews the code:
+Choose how to review the code:
 
 - `code-guard`: the custom review skill from builder-skills
 - `code-review`: the review skill included with Claude Code
+- `Nothing`: no code review
 
-Look for a `Commit review skill` line in the project's `CLAUDE.md` and use the skill it names. If there is no such line, ask the user which one to use, wait for the answer, and add this line to the commit rules, creating the file if needed:
+Look for a `Commit review skill` line in the project's `CLAUDE.md` and use the option it names. If there is no such line, ask the user which option to use, explain that `Nothing` commits and pushes without a code review, wait for the answer, and add this line to the commit rules, creating the file if needed:
 
-- Commit review skill: `<chosen skill>`
+- Commit review skill: `<chosen option>`
 
 Do not ask again in this project. Change the line only when the user explicitly asks. Tell the user when you add or change it, and leave that edit out of the current commit unless they ask to include it.
 
-Run the chosen skill on the changes to be committed and wait for its findings:
+If the choice is `Nothing`, skip the rest of this step and continue with step 3. Do not ask whether to commit and push without a review. Mention in the final report that the code was not reviewed.
+
+Otherwise, run the chosen skill on the changes to be committed and wait for its findings:
 
 - **With `code-guard`:** if the user staged the changes, ask it to review only the staged ones.
 - **With `code-review`:** give it the paths of the files to be committed, without `--fix`. It may also report on unstaged changes or earlier commits, so consider only findings about the changes to be committed.
@@ -58,7 +62,7 @@ If a check fails, show the command and the important part of the error, and stop
 
 ### 4. Create the commit
 
-Confirm that the changes are the same ones that were reviewed. If they are different, repeat the process from step 1.
+Confirm that the changes are the same ones that were reviewed and checked. If they are different, repeat the process from step 1.
 
 If the user staged the changes, do not run `git add`. Otherwise, stage only the files chosen in step 1. Run `git commit` without `-a` or file paths, because those would include unstaged changes. Create the commit with the message that follows the rules above. If a Git hook fails or modifies files, report it and stop.
 
