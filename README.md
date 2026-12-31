@@ -45,7 +45,7 @@ flowchart TD
 
     classDef green fill:transparent,stroke:#2da44e,stroke-width:2px,color:#ffffff
     class A,B,C,D,E green
-    linkStyle default stroke:#2da44e,stroke-width:2px,color:#2da44e
+    linkStyle default stroke:#2da44e,stroke-width:2px,color:#FCC513
 ```
 
 You can start at any step. <b>commit-n-push</b> can also run <b>code-guard</b> for you.
