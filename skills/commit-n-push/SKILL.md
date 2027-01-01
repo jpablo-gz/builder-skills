@@ -41,7 +41,9 @@ Look for a `Commit review skill` line in the project's `CLAUDE.md` and use the o
 
 - Commit review skill: `<chosen option>`
 
-Do not ask again in this project. Change the line only when the user explicitly asks. Tell the user when you add or change it, and leave that edit out of the current commit unless they ask to include it.
+Do not ask again in this project. Change the line only when the user explicitly asks. Tell the user when you add or change it.
+
+Save the line before running the review skill.
 
 If the choice is `Nothing`, skip the rest of this step and continue with step 3. Do not ask whether to commit and push without a review. Mention in the final report that the code was not reviewed.
 
